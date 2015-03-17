@@ -1,4 +1,4 @@
-You can install the repository via SuperRepo.org:
+# You can install the repository via SuperRepo.org:
 
 * As shown @ https://superrepo.org/get-started/
 
