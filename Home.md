@@ -5,9 +5,9 @@ Install Repository:
 
 
 
-[Manual Install](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstallManual)
+* [Manual Install](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstallManual)
 
-[Install using SuperRepo](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstalSuperRepo)
+* [Install using SuperRepo](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstalSuperRepo)
 
 
 
