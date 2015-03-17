@@ -9,5 +9,8 @@ Install Repository:
 
 * [Install using SuperRepo](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstalSuperRepo)
 
+* [Contact](https://github.com/HIGHWAY99/repository.thehighway/wiki/Contact)
+
+* [AddonsLists](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists)
 
 
