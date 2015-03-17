@@ -1,7 +1,7 @@
 Welcome to the repository.thehighway wiki!
 
 
-Install Repository:
+# Install Repository:
 
 
 
