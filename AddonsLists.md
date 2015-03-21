@@ -1,18 +1,18 @@
 # Addon Lists
 
 * **[Dev. Tools](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#dev-tools)**
-* [Screensavers](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListScreensavers)
-* [Skins](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListSkins)
+* **[Screensavers](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#screensavers)**
+* **[Skins](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#skins)**
 * **[Games](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#games)**
 * **[Programs - Playful Apps](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#programs---playful-apps)**
 * **[Programs - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#programs---other)**
-* [Pictures](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListPictures)
-* [Videos - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosOther)
-* [Videos - Anime](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosAnime)
-* [Videos - Streams](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosStreams)
-* [Music](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListMusic)
-* [Radio](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListRadio)
-* [Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListOther)
+* **[Pictures](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#pictures)**
+* **[Videos - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#videos---other)**
+* **[Videos - Anime](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#videos---anime)**
+* **[Videos - Streams](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#videos---streams)**
+* **[Music](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#music)**
+* **[Radio](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#radio)**
+* **[Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#other)**
 
 
 ***
