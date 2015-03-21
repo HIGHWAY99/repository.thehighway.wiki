@@ -1,31 +1,18 @@
 # Addon Lists
 
 * **[Dev. Tools](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#dev-tools)**
-
 * [Screensavers](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListScreensavers)
-
 * [Skins](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListSkins)
-
 * [Games](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListGames)
-
 * [Programs - Playful Apps](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListProgramsPlayfulApps)
-
 * [Programs - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListProgramsOther)
-
 * [Pictures](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListPictures)
-
 * [Videos - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosOther)
-
 * [Videos - Anime](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosAnime)
-
 * [Videos - Streams](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosStreams)
-
 * [Music](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListMusic)
-
 * [Radio](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListRadio)
-
 * [Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListOther)
-
 
 
 ***
@@ -99,3 +86,132 @@ Select player core to be used via Addon Settings.
 
 
 ***
+
+
+# Screensavers
+
+
+***
+
+
+# Skins
+
+
+***
+
+
+# Games
+
+
+
+* Connect 4 (Local 2-Player mode only)
+
+* Rock Paper Scissors
+
+* Pocket Watch Hunt
+
+* Zodiac Smack
+
+* Duck Hunt
+
+* Word Find Puzzles
+
+* Exit The Maze
+
+* Exit The Maze 2
+
+* Dungeon Crawler
+
+* Turkey Hunt
+
+* Tank Warfare
+
+* Match Cards
+
+* Blackjack (1-Player vs AI-Dealer)
+
+
+***
+
+
+# Programs - Playful Apps
+
+
+
+* Love Tester
+
+* Love Checker
+
+* Love Flames
+
+* Love Poems
+
+* Moon Phases
+
+* Daily Horoscope
+
+* Stellar Diet
+
+
+
+***
+
+
+# Programs - Other
+
+* Dreamcatcher
+
+* SendTo Axel
+
+
+
+***
+
+
+# Pictures
+
+
+* Kiss Manga
+
+
+
+***
+
+
+# Videos - Other
+
+
+***
+
+
+# Videos - Anime
+
+
+***
+
+
+# Videos - Streams
+
+
+***
+
+
+# Music
+
+
+***
+
+
+# Radio
+
+
+***
+
+
+# Other
+
+
+***
+
+
+
