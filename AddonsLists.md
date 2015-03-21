@@ -4,8 +4,8 @@
 * [Screensavers](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListScreensavers)
 * [Skins](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListSkins)
 * **[Games](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#games)**
-* [Programs - Playful Apps](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListProgramsPlayfulApps)
-* [Programs - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListProgramsOther)
+* **[Programs - Playful Apps](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#programs---playful-apps)**
+* **[Programs - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#programs---other)**
 * [Pictures](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListPictures)
 * [Videos - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosOther)
 * [Videos - Anime](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListVideosAnime)
@@ -18,7 +18,7 @@
 ***
 
 
-# Dev. Tools
+## Dev. Tools
 
 
 * **Text Reader**
@@ -88,19 +88,19 @@ Select player core to be used via Addon Settings.
 ***
 
 
-# Screensavers
+## Screensavers
 
 
 ***
 
 
-# Skins
+## Skins
 
 
 ***
 
 
-# Games
+## Games
 
 
 
@@ -134,7 +134,7 @@ Select player core to be used via Addon Settings.
 ***
 
 
-# Programs - Playful Apps
+## Programs - Playful Apps
 
 
 
@@ -157,7 +157,7 @@ Select player core to be used via Addon Settings.
 ***
 
 
-# Programs - Other
+## Programs - Other
 
 * Dreamcatcher
 
@@ -168,7 +168,7 @@ Select player core to be used via Addon Settings.
 ***
 
 
-# Pictures
+## Pictures
 
 
 * Kiss Manga
@@ -178,37 +178,37 @@ Select player core to be used via Addon Settings.
 ***
 
 
-# Videos - Other
+## Videos - Other
 
 
 ***
 
 
-# Videos - Anime
+## Videos - Anime
 
 
 ***
 
 
-# Videos - Streams
+## Videos - Streams
 
 
 ***
 
 
-# Music
+## Music
 
 
 ***
 
 
-# Radio
+## Radio
 
 
 ***
 
 
-# Other
+## Other
 
 
 ***
