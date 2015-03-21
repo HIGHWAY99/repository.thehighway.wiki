@@ -1,6 +1,6 @@
 # Addon Lists
 
-* [Dev. Tools](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListDevTools)
+* **[Dev. Tools](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#dev-tools)**
 
 * [Screensavers](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListScreensavers)
 
