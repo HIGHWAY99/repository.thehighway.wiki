@@ -3,7 +3,7 @@
 
 * **Text Reader**
 1. Load a txt, log or other file for viewing.
-2. Now has some slight highlighting for use when loading .log files.
+1. Now has some slight highlighting for use when loading .log files.
 
 * **Text Editor** (not fully functional)
 1. Seems to have some issues on Helix (xbmc 14.x).
