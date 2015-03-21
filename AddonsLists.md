@@ -3,7 +3,7 @@
 * **[Dev. Tools](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#dev-tools)**
 * [Screensavers](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListScreensavers)
 * [Skins](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListSkins)
-* [Games](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListGames)
+* **[Games](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#games)**
 * [Programs - Playful Apps](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListProgramsPlayfulApps)
 * [Programs - Other](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListProgramsOther)
 * [Pictures](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListPictures)
