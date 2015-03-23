@@ -159,19 +159,21 @@ And much more.
 
 
 
-* Love Tester
+* **Love Tester**
 
-* Love Checker
+* **Love Checker**
 
-* Love Flames
+* **Love Flames**
 
-* Love Poems
+* **Love Poems**
 
-* Moon Phases
+* **Moon Phases**
 
-* Daily Horoscope
+* **Daily Horoscope**
 
-* Stellar Diet
+Find out your daily horoscope.
+
+* **Stellar Diet**
 
 
 
@@ -180,10 +182,13 @@ And much more.
 
 ## Programs - Other
 
-* Dreamcatcher
+* **Dreamcatcher**
 
-* SendTo Axel
+A tool used to download a copy of what's currently playing.  This does actually download via a seperate connection, thus basically downloading a 2nd copy.  This means you can at anytime stop the video / audio currently playing and the other copy will still continue to download for later viewing.
 
+* **SendTo Axel**
+
+A tool for use with Axel Downloader to play and / or download video / audio FILE(s) with use of multiple connections.  Does not work with ALL hosts.
 
 
 ***
@@ -192,7 +197,7 @@ And much more.
 ## Pictures
 
 
-* Kiss Manga
+* **Kiss Manga**
 
 
 
