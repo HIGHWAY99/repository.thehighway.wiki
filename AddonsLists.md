@@ -97,6 +97,27 @@ Select player core to be used via Addon Settings.
 ## Skins
 
 
+
+* **skin.confluence.hwy2015**
+
+This is a stand-a-lone skin of it's own modified from Confluence at the time 14.0 was coming out.  It has not had any updates added to it that's been added to Confluence since then, as of yet.
+
+It does however have many nice features, such as MANY more home-screen shortcuts.
+
+A right-sided side-panel in some areas.
+
+Additional buttons on home-screen and full-screen player controls.
+
+Many color schemes.
+
+Custom mouse pointer graphics, selectable by user.
+
+A list of size options for the mouse pointer.
+
+And much more.
+
+
+
 ***
 
 
@@ -104,31 +125,31 @@ Select player core to be used via Addon Settings.
 
 
 
-* Connect 4 (Local 2-Player mode only)
+* **Connect 4** (Local 2-Player mode only)
 
-* Rock Paper Scissors
+* **Rock Paper Scissors**
 
-* Pocket Watch Hunt
+* **Pocket Watch Hunt**
 
-* Zodiac Smack
+* **Zodiac Smack**
 
-* Duck Hunt
+* **Duck Hunt**
 
-* Word Find Puzzles
+* **Word Find Puzzles**
 
-* Exit The Maze
+* **Exit The Maze**
 
-* Exit The Maze 2
+* **Exit The Maze 2**
 
-* Dungeon Crawler
+* **Dungeon Crawler**
 
-* Turkey Hunt
+* **Turkey Hunt**
 
-* Tank Warfare
+* **Tank Warfare**
 
-* Match Cards
+* **Match Cards**
 
-* Blackjack (1-Player vs AI-Dealer)
+* **Blackjack** (1-Player vs AI-Dealer)
 
 
 ***
