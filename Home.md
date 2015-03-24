@@ -15,6 +15,6 @@ Welcome to the repository.thehighway wiki!
 
 * [AddonsLists](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists)
 
-* [Dev. Tools](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsListDevTools)
+* [Dev. Tools](https://github.com/HIGHWAY99/repository.thehighway/wiki/AddonsLists#dev-tools)
 
 
