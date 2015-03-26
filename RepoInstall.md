@@ -32,8 +32,9 @@
 
 
 # You can install the repository via gosub.dk:
-* Add Files source named "gosub": http://gosub.dk/repositories/
+* Add Files source named "gosub": http://gosub.dk
 * Then goto: System - Addons - Install from zip file - gosub (the Files source you just made).
+* Select "repositories".
 * Select "repository.thehighway-0.0.6.zip", 0.0.6 might be a different set of numbers in the future.
 * Once it's done downloading and installing, you man then go back to the "Get Add-ons" list and select TheHighway's Addons" (sometimes having to force refresh), and browse a list of addons by TheHighway for download.
 
