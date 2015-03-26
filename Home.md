@@ -11,6 +11,8 @@ Welcome to the repository.thehighway wiki!
 
 * [Install using Megatron](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-mega-trontv)
 
+* [Install using Gosub](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-gosubdk)
+
 # Other Stuff
 
 * [Contact](https://github.com/HIGHWAY99/repository.thehighway/wiki/Contact)
