@@ -5,7 +5,7 @@ Welcome to the repository.thehighway wiki!
 
 
 
-* [Manual Install](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstallManual)
+* [Manual Install](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall)
 
 * [Install using SuperRepo](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstalSuperRepo)
 
