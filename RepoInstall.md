@@ -22,7 +22,6 @@
 
 
 # You can install the repository via mega-tron.tv:
-* As shown @ https://superrepo.org/get-started/
 * Add Files source named "Megatron": http://transform.mega-tron.tv/
 * Then goto: System - Addons - Install from zip file - Megatron (the Files source you just made).
 * Select "Repos".
