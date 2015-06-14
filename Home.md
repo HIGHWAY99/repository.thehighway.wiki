@@ -13,6 +13,8 @@ Welcome to the repository.thehighway wiki!
 
 * [Install using Gosub](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-gosubdk)
 
+* [Install using MK](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-mk)
+
 # Other Stuff
 
 * [Contact](https://github.com/HIGHWAY99/repository.thehighway/wiki/Contact)
