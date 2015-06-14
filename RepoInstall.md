@@ -44,3 +44,12 @@ Keep in mind that this is for those on helix, though most stuff will likely work
 
 
 
+# You can install the repository via mk:
+* Add Files source named "mk": http://kodi.metalkettle.co
+* Then goto: System - Addons - Install from zip file - mk (the Files source you just made).
+* Select "Recommended Repositories".
+* Select "repository.thehighway-0.0.6.zip", 0.0.6 might be a different set of numbers in the future.
+* Once it's done downloading and installing, you man then go back to the "Get Add-ons" list and select TheHighway's Addons" (sometimes having to force refresh), and browse a list of addons by TheHighway for download.
+
+
+
