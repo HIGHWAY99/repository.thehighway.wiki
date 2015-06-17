@@ -9,9 +9,9 @@ Welcome to the repository.thehighway wiki!
 
 * [Install using SuperRepo](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-superrepoorg)
 
-* [Install using Megatron](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-mega-trontv)
+* [Install using Megatron](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-mega-trontv) ( D O W N )
 
-* [Install using Gosub](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-gosubdk)
+* [Install using Gosub](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-gosubdk) ( D O W N )
 
 * [Install using MK](https://github.com/HIGHWAY99/repository.thehighway/wiki/RepoInstall#you-can-install-the-repository-via-mk)
 
