@@ -25,6 +25,9 @@ Keep in mind that this is for those on helix, though most stuff will likely work
 
 
 # You can install the repository via mega-tron.tv:
+
+( D O W N )
+
 * Add Files source named "Megatron": http://transform.mega-tron.tv/
 * Then goto: System - Addons - Install from zip file - Megatron (the Files source you just made).
 * Select "Repos".
@@ -35,6 +38,9 @@ Keep in mind that this is for those on helix, though most stuff will likely work
 
 
 # You can install the repository via gosub.dk:
+
+( D O W N )
+
 * Add Files source named "gosub": http://gosub.dk
 * Then goto: System - Addons - Install from zip file - gosub (the Files source you just made).
 * Select "repositories".
